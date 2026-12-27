@@ -78,11 +78,9 @@ Test result: [Enter your actual test result here, for example: 13 of 13 checks p
 ## Screenshots
 
 ### 1. Calculator performing a calculation
-
 ![Calculator calculation](screenshots/calculation.png)
 
-### 2. Division by zero error message
-
+### 2. Division by zero error
 ![Division by zero](screenshots/division-error.png)
 
 ## How the Calculator Works
